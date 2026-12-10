@@ -1,22 +1,21 @@
 # Yihu Hou Academic Website
 
-This repository contains a lightweight single-page academic website for GitHub Pages.
+This repository contains a static academic website for GitHub Pages.
 
 ## Main Files
 
 - `index.html`: page content
 - `assets/styles.css`: layout and styling
-- `assets/script.js`: small interaction effects
+- `assets/script.js`: footer year
 - `assets/yihu-photo.jpg`: web-optimized profile photo
 
 ## Current Structure
 
-The site currently includes:
+The homepage includes the research list, teaching, CV, and contact details.
+Each paper is one article with a collapsible abstract. The current screening paper
+uses `jmp.pdf`. The December 2022 job market paper uses `jmp-2022.pdf`.
 
-1. Intro section with photo and current appointment
-2. Research section with three projects
-3. HTML CV section with appointment, education, and teaching
-4. Contact section
+Course materials are in `Teaching/advanced-microeconomics/`.
 
 ## Publish
 
